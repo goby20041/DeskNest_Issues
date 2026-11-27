@@ -1,0 +1,33 @@
+name: 功能建议
+description: 希望桌巢新增或改进的功能
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你的建议。请说明你的使用场景，帮助我们理解需求。
+
+  - type: textarea
+    id: need
+    attributes:
+      label: 你希望解决什么问题
+      description: 描述你的使用场景或当前遇到的痛点
+      placeholder: "我希望桌巢能……"
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你期望的功能或改进
+      description: 描述你期望实现的效果，越具体越好
+      placeholder: "建议新增……"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternative
+    attributes:
+      label: 你考虑过的替代方案（可选）
+      description: 有没有临时办法或其它软件能做到，供参考

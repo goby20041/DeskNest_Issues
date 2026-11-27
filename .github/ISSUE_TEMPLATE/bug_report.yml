@@ -1,0 +1,58 @@
+name: Bug 报告
+description: 软件异常、崩溃、功能错误、更新失败等
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你反馈问题。请尽量完整填写以下信息，帮助我们快速定位。
+
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      description: 在桌巢「帮助 → 关于」里可查看版本号，例如 v1.5.8
+      placeholder: "v1.5.8"
+    validations:
+      required: true
+
+  - type: input
+    id: channel
+    attributes:
+      label: 安装渠道
+      description: 你是从哪里安装的？官网免安装版 / 微软商店版
+      placeholder: "官网免安装版"
+
+  - type: input
+    id: os
+    attributes:
+      label: 操作系统
+      description: 例如 Windows 11 23H2、Windows 10 22H2
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: describe
+    attributes:
+      label: 问题描述
+      description: 发生了什么？期望是什么？实际是什么？
+      placeholder: "清晰描述问题现象……"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 按顺序列出能触发该问题的操作步骤
+      placeholder: "1. 打开桌巢\n2. 点击……\n3. 出现……"
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: 日志 / 截图（可选）
+      description: 如有报错信息、崩溃提示或截图，请附上。日志目录通常在 `F:\桌巢DeskNest\logs\`
